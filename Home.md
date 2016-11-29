@@ -20,9 +20,14 @@ Plan kun gosa lama dha. Kan yeroo dhihoo fi kan yeroo dheeraa. Long term and sho
 
 8. Yoo xiqqaate bara 2020 Associate Degree dhaan eebbifamta jechuudha. 
 
-9. Barnoota College kana ati tola akka barattuuf Seerri America siif eeyyama. Tsion garuu tola barachuu hin dandeessu. Carraan tola barachuu kun amma si jala darbinaan, seera amma jiruun atis, ilmoon kees, ilmoon ilmoo keetiis, walumaa galatti generation kee carraa tola kana hin argatu jechuudha. Yoo galiin hojii keetii(maatii kee waliin) waggaatti ati hojjette "below poverty level" mootummaan kaahe sanaa gadi ta'e malee. Hojii hojjennaan immoo galiin ati waggaatti argattu "Below poverty level" sana bira ni darba.
+9. Barnoota College kana ati tola akka barattuuf Seerri America siif eeyyama. Tsion garuu tola barachuu hin dandeessu. Carraan tola barachuu kun amma si jala darbinaan, seera amma jiruun atis, ilmoon kees, ilmoon ilmoo keetiis, walumaa galatti generation kee carraa tola barachuu kana argachuu hin dandeessani jechuudha, yoo galiin hojii keetii(maatii kee waliin) waggaatti ati hojjette "below poverty level" mootummaan kaahe sanaa gadi ta'e malee. Hojii hojjennaan immoo galiin ati waggaatti argattu "Below poverty level" sana bira ni darba.
 
 10. Bachelor Science keetiin hojii jalqabuu. Kun "Dream of American life" dhaaf bu'ura guddaa dha. Student loan otoo ofirraa hin qabaatiin, ummurii kee ijoollummaatiin hojii professional jalqabda jechuudha. Gargaarsa Waaqayyootiin gaafa sadarkaa kanarraan si geenye "Modern Slavery" jalaa baate, role model namoota heedduuf taata jennee karoorsine turre. Gaafa hojii professional kana qabatte jiruu America ishii "modern Slavery" hin taane jalqabda jechuudha. Biyya kanatti amma barattee gosoota hojii ani yeroo darbe xalayaa facebook kee irratti siif erge sana bira hin darbinetti, garbummaa hammayyaa keessa jiraachuudha jennee waan yaadnuuf cimsinee barachuu kee barbaanna tureeyyu. Keessattuu, otoo carraa fi fira qabanii ummurii waggaa 18n garboomuun salphina jedheen yaada. 
 
-11. Gaafa waggaa 5 guuttu lammii biyya kanaa fudhachuu. Achumaan haadha kee fi abbaa kee ykn tokkoosaanii daftee fiduu. Isaan akka as gahaniin obboolaa kee ummuriin isaanii 21 gadi ta'aniif apply godhu. Kana jechuun haadha kee, abbaa kee fi obboloonni kee ummuriin isaanii 21 gadi ta'an hundisaanii waggaa saddeettan kana asi jiru jechuudha. 21 gadi jechuun waggaa saddeettan kana 21 gadi ta'uu qabu jechuu kooti. 
+11. Gaafa waggaa 5 guuttu lammii biyya kanaa fudhachuu. Achumaan haadha kee fi abbaa kee ykn tokkoosaanii daftee fiduu. Isaan akka as gahaniin obboolaa kee ummuriin isaanii 21 gadi ta'aniif apply godhu. Kana jechuun haadha kee, abbaa kee fi obboloonni kee ummuriin isaanii 21 gadi ta'an hundisaanii waggaa saddeettan kana as jiru jechuudha. 21 gadi jechuun waggaa saddeettan kana 21 gadi ta'uu qabu jechuu kooti. 
+
+ Wanti ati beekuu qabdu: yeroo yaadoota kana mara siif yaanne nuti yoomillee nama ati itti heerumtu akka siif filachuu hin barbaanne fi filannoo kee akka dhiistufis fedhii keenya akka hin taane irra deebinee sitti himuu barbaanna.
+Akkuma armaan olitti siif ibsine dhamaatiin keenya sumaan iddoo guddaatiin si gahuuf qofa tureeyyu.
+
+Egaa hundaafuu akka nuti siif yaanne fi hawwinee si eegganne nu bira dhufuunkee hafus iddoodhuma jirtutti akka Waaqayyo karaa hundaan si gargaaruu fedhii keenya. Jabaadhu siin jenna.
 
