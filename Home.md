@@ -14,7 +14,7 @@ Plan kun gosa lama dha. Kan yeroo dhihoo fi kan yeroo dheeraa. Long term and sho
 5. Guyyaa hojii jalqabderraa eegaltee Abbaa keetiif bakka jireenyaa qilleensi isaa fayyaa Baqqalaatiif gaarii ta'etti mijeessuufii. Dhibeen abbaa kee rakkiftu sun yeroo maraa ija koo dura dhaabbatti. Gaafan DV kee dhagahullee jalqaba kanatu natti yaadatame. Qilleensi Baabbichaayyuu akka itti foyyeessu dhagaheen ture. Ambo immoo waan ho'uuf yeroo dhibeen sun Gaajootti itti kaate gara Ambootti dhufee takka akka jiraachuu danda'u mijeessuufii. 
 
 6. America lixxee waggaa tokko keessatti Basic English fudhattee ofirraa fixxa. Akkuma Basic English fixxeen College galtee College Level English jalqabda. Yeroo College Level English fudhattu kana, course major ati barbaaddus fudhatta jechuudha. Major kee yeroon jedhu, field/department ati barachuu barbaaddu jechuudha. Fkn Engineering, Nurse, Doctor, etc. 
-2018 keessatti College Level English ofirraatti fixxa jechuudha. Course major kees hedduusaa fudhatta. 
+Bara 2018 keessatti College Level English ofirraa fixxa jechuudha. Course major kees hedduusaa fudhatta. 
 
 7. Bara 2019 fi sana booda major kee qofa barattaa jechuudha. Haala heerumuu kee fi sagantaa kee kan biraa irratti hundooftee, yoo barbaadde Associate Degree kan waggaa 2 barattee eebbifamuu dandeessa, yoo gamnoomtemmoo Bachelor of Science kan waggaa 4 barattee eebbifamta. 
 
