@@ -30,17 +30,13 @@ Nuti karoorri siif qabnu nu bira dhuftee, haala armaan gadiitiin jireenya Americ
 	Egaa sadarkaa nuti siif hawwine kanarra gawuuf, bultoon ati keessa galaa jirtu kun siif eeyyamaa laataa?
 	Murtoon ati har'a biyya teessee murteessitu kun yeroo America keessa dhuftee galte wayi sii jeeqaa laata?
 	
-Hubachiisa:-  Carraa kanatti gargaaramtee hin barattu yoo ta'emmoo, bara jireenyakee guutuu magaazana kaartoonii keessa dhaabattee kaartoonii ashagaaa haftaa 
-			  jechuu dha.
-			  Yookiin immoo mana fincaanii qulqulleessaa hafta, English language fooyyeessuus hin dandeessuu jechuu dha!!
+Hubachiisa:-  Carraa kanatti gargaaramtee hin barattu yoo ta'emmoo, bara jireenyakee guutuu magaazana kaartoonii keessa dhaabattee kaartoonii ashagaaa haftaa jechuu dha. Yookiin immoo mana fincaanii qulqulleessaa hafta, English language fooyyeessuus hin dandeessuu jechuu dha!!
 			 
 	Gabaabumatti, biyya kanatti namni barate iddoo namoota baratanii oolee gala, mindaa gaariis argata jechuu dha.
-	Namni hin baranne immoo hojii humnaa hojjechaa warra baratan tajaajilaa hafaa jechuudha.  Kun muuxannoo ani turtii biyya America keessa turetti
-	kaanan argen sitti himaa jira.
+	Namni hin baranne immoo hojii humnaa hojjechaa warra baratan tajaajilaa hafaa jechuudha.  Kun muuxannoo ani turtii biyya America keessa turetti kaanan argen sitti himaa jira.
 	
 	Bakki/biyyi ati keessa jiraattu bultoodhaaf gahee guddaa qaba.
-	Fakkeenyaaf dubarri BAADIYYAA MUUNYOO jiraattu tokko ummurrii ishii waggaa meeqaatti heerumtii? Waggaa 12 jalqabanii otoo fedhii ishii hin gaafatiin 
-	heerumsiisu. Waggaa 16 dabarraan haftuu fa'aa jedhuun. Mee dubara ummurii ishii 14tti munyootti heerumte tokko, 
+	Fakkeenyaaf dubarri BAADIYYAA MUUNYOO jiraattu tokko ummurrii ishii waggaa meeqaatti heerumtii? Waggaa 12 jalqabanii otoo fedhii ishii hin gaafatiin heerumsiisu. Waggaa 16 dabarraan haftuu fa'aa jedhuun. Mee dubara ummurii ishii 14tti munyootti heerumte tokko, 
 	waggaa 3f abbaa manaashii waliin munyoo turanii, gaafa ishiin waggaa 17 geessu magaalaa Finfinneetti wal fudhatanii galanii. 
 	Mucayyoon kun uriishii 17n bultoo qabattee Finfinnee keessa jiraachuun waan ishii jeequ natti fakkaata.
 	Dubarri MAGAALAA AMBOO keessa jiraattu tokko hoo? yoo xiqqaate hanga tokko ni baratti, hiryaa qabatti, hiryummaan turti, gaafa kutaa 12 xumurte university galti.
